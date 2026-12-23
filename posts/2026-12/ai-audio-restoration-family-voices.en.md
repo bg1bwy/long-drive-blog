@@ -2,7 +2,7 @@
 title: "AI Audio Restoration: Rescuing Family Voices from Old Tapes"
 excerpt: "AI can de-noise, un-warp, and transcribe every word. But the restored version is only a copy — the original recording is the treasure. Keep both and anchor them permanently."
 lang: en
-date: 2026-12-22
+date: 2026-12-23
 canonical_url: https://longdrive.cc/blog/ai-audio-restoration-family-voices
 ---
 

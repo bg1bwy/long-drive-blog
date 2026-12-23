@@ -2,7 +2,7 @@
 title: "AIで古い録音を修復：テープのノイズから家族の声を救い出す"
 excerpt: "AI はノイズを消し、ヨレを戻し、一字一句書き起こせる。でも修復版はコピー——元の録音がオリジナル。両方を保ち、永久にアンカーしよう。"
 lang: ja
-date: 2026-12-22
+date: 2026-12-23
 canonical_url: https://longdrive.cc/blog/ai-audio-restoration-family-voices
 ---
 

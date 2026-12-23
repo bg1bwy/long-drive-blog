@@ -2,7 +2,7 @@
 title: "AI 修復老錄音：把家人的聲音從磁帶雜訊裡搶救回來"
 excerpt: "AI 能去雜訊、修復帶速、逐字轉錄。但修復版只是副本——原始錄音才是原件。兩者都留，並永久錨定。"
 lang: zh
-date: 2026-12-22
+date: 2026-12-23
 canonical_url: https://longdrive.cc/blog/ai-audio-restoration-family-voices
 ---
 
