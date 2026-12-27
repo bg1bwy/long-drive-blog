@@ -2,7 +2,7 @@
 title: "AIと家族の手紙：手紙を書き起こし、永久に残す"
 excerpt: "AI はスキャン、筆跡の認識、一字一句の書き起こし、翻訳ができる。でも元の筆跡こそが手紙そのもの——両方を保ち、永久にアンカーしよう。"
 lang: ja
-date: 2026-12-26
+date: 2026-12-27
 canonical_url: https://longdrive.cc/blog/handwritten-letters-ai-transcription-digital-immortality
 ---
 

@@ -2,7 +2,7 @@
 title: "AI and Family Letters: The Digital Immortality of Handwritten Letters"
 excerpt: "AI can scan, recognize handwriting, transcribe word for word, and translate. But the original handwriting is the letter itself — keep both, and anchor them permanently."
 lang: en
-date: 2026-12-26
+date: 2026-12-27
 canonical_url: https://longdrive.cc/blog/handwritten-letters-ai-transcription-digital-immortality
 ---
 

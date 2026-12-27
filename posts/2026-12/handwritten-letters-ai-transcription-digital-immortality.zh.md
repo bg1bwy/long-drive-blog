@@ -2,7 +2,7 @@
 title: "AI 與家書：手寫信件的數位永生"
 excerpt: "AI 能掃描、識別手寫、逐字轉錄、翻譯。但原始筆跡才是信本身——兩者都留，並永久錨定。"
 lang: zh
-date: 2026-12-26
+date: 2026-12-27
 canonical_url: https://longdrive.cc/blog/handwritten-letters-ai-transcription-digital-immortality
 ---
 
