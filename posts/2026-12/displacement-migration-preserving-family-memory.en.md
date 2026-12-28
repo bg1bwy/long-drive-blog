@@ -2,7 +2,7 @@
 title: "Displacement and Moving: How Families in Turbulent Times Keep Their Memory"
 excerpt: "AI can scan, restore, transcribe, and organize a family's scattered records. But what it produces is copies and indexes — the originals are the treasure, and for a family on the move, they are what gets lost first."
 lang: en
-date: 2026-12-27
+date: 2026-12-28
 canonical_url: https://longdrive.cc/blog/displacement-migration-preserving-family-memory
 ---
 

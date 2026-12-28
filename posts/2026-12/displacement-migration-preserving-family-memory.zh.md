@@ -2,7 +2,7 @@
 title: "流離與搬遷：動盪年代的家庭如何保住記憶"
 excerpt: "AI 能掃描、修復、轉錄、整理散落的家族記錄。但 AI 產出的是副本與索引——原件才是珍寶，而對搬遷中的家庭來說，原件恰恰是最先失去的。"
 lang: zh
-date: 2026-12-27
+date: 2026-12-28
 canonical_url: https://longdrive.cc/blog/displacement-migration-preserving-family-memory
 ---
 

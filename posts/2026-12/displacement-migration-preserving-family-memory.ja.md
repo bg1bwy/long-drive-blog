@@ -2,7 +2,7 @@
 title: "避難と引っ越し：動乱の時代に家族の記憶を守る"
 excerpt: "AI は散らかった家族の記録をスキャンし、修復し、書き起こし、整理できる。でも AI が生み出すのはコピーと索引——原本こそが宝物で、引っ越しの最中でこそ、原本は最も失われやすい。"
 lang: ja
-date: 2026-12-27
+date: 2026-12-28
 canonical_url: https://longdrive.cc/blog/displacement-migration-preserving-family-memory
 ---
 
