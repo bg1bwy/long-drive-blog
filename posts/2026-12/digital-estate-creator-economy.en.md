@@ -1,58 +1,64 @@
 ---
-title: "Digital Estate Planning for the Creator Economy: Income, Portfolio, and Licensing"
-excerpt: "A creator's estate includes income streams, contracts, and licenses that freeze with the account. Inventory the money, archive the rights, preserve the portfolio permanently — and write the handover memo."
+title: "Who keeps a creator's income, portfolio, and licensing running after they die?"
+excerpt: "A creator's digital estate is not just accounts and photos — it is income streams, client contracts, and licensing terms that freeze the moment the account becomes unreachable. Inventory it, archive the originals, store them permanently, and handle the money and rights with a lawyer."
 lang: en
 date: 2026-12-28
 canonical_url: https://longdrive.cc/blog/digital-estate-creator-economy
 ---
 
-# Digital Estate Planning for the Creator Economy: Income, Portfolio, and Licensing
+A full-time creator's digital estate is more complicated than an ordinary person's assets: beyond photos and accounts sit income, client contracts, licensing terms, membership subscriptions, and outsourced media libraries. When a creator falls ill or dies, that income freezes with the accounts — ad revenue locked, contracts unarchived, licenses nobody can renew.
 
-A full-time creator's digital estate is more complicated than an ordinary person's digital assets. It is not just photos and accounts — there is income, client contracts, licensing terms, membership subscriptions, and outsourced media libraries. After you are gone, who keeps all of that running?
+AI can do most of the organizing: inventory the income, archive the documents, sort the portfolio, draft the handover memo. It cannot move the money channel, decide which licenses to renew, or substitute for legal paperwork. And everything it touches is a copy — the originals and first-hand records are the real treasure, and where you store them decides whether they survive.
 
-When many creators fall ill or pass away, their income freezes along with their accounts: ad revenue locked, contracts unarchived, licenses nobody can renew. Family members who want to help cannot even find the door.
+## What AI can actually do for creator-economy estate planning
 
-## What AI can do
+AI makes a complicated inventory practical, but every decision it produces still needs your judgment.
 
-For creator-economy estate planning, AI can:
+- Inventory every income stream — ads, memberships, tips, licensing, outsourcing — into one list.
+- Archive contracts and license documents: scan, transcribe, and index the scattered emails, agreements, and permits.
+- Organize the portfolio: sort a decade of work by date, type, and licensing status.
+- Draft handover documents: a first draft of a "work and income instructions" memo saying who continues what and who stops.
 
-- inventory every income stream — ads, memberships, tips, licensing, outsourcing — into one list;
-- archive contracts and license documents: scan, transcribe, and index the scattered emails, agreements, and permits;
-- organize the portfolio: sort a decade of work by date, type, and licensing status;
-- draft handover documents: produce a first draft of a "work and income instructions" memo that says who continues what and who stops.
+Which income to maintain, which licenses to renew, which to stop — those decisions are only yours to make.
 
-AI makes the complicated inventory practical. But which income to maintain, which licenses to renew, which to stop — those decisions only you can make.
+## Two things AI cannot inherit for you
 
-## The twist: AI organizes information; money and rights need separate handling
+AI organizes information and copies. A creator's estate has two parts it cannot handle.
 
-Note carefully: AI helps you inventory, archive, and draft — but what it organizes is information and copies. A creator's digital estate has two parts AI cannot handle.
-
-The first is **the money channel**: ad revenue, membership income, and platform tips are all bound to the creator account. When the account is inaccessible, the income freezes. Many platform terms forbid transferring accounts, which means this income is effectively uninheritable.
+The first is the **money channel**: ad revenue, membership income, and platform tips are bound to the creator account. When the account is inaccessible, the income freezes. Many platform terms forbid transferring accounts, which means this income is effectively uninheritable.
 
 The second is **rights and licensing**: who did you license your work to? Which licenses are exclusive, which have deadlines? Who fulfills the client contracts? These need legal documents and contractual awareness — digitization does not solve them.
 
-So a creator's digital estate plan equals digital file planning plus legal and financial arrangements. Both are indispensable.
+So a creator's plan equals digital file planning plus legal and financial arrangements. Both are indispensable.
 
-There is also an often-overlooked part: the media library. Years of accumulated photos, fonts, sound effects, templates, and raw files usually have the most complicated licensing — which were purchased, which belong to clients, which may continue to be used. Each needs to be documented.
+## The media library is the part everyone forgets
+
+Years of accumulated photos, fonts, sound effects, templates, and raw files usually carry the messiest licensing of all.
+
+Some items were purchased, some belong to clients, some may continue to be used — and the raw files and first-hand sources behind them are the material that cannot be re-downloaded from a platform later. Each item needs to be documented, and the originals need somewhere to live that does not depend on a single account staying open.
 
 ## A practical planning checklist
 
-1. **Income inventory**: list every income source, its platform, payment method, and account status;
-2. **Archive contracts**: scan active contracts, licenses, and agreements; note their deadlines;
-3. **Preserve the portfolio permanently**: store representative work and the full archive permanently; get a permanent URL and checksum;
-4. **Licensing status sheet**: for each work, record who it is licensed to, the scope, and the expiration date;
-5. **Handover memo**: write an "after I'm gone" note: which accounts to terminate, which income to handle, who may keep using the work;
+Work through these in order; most of the anxiety disappears once the list exists.
+
+1. **Income inventory**: list every income source, its platform, payment method, and account status.
+2. **Archive contracts**: scan active contracts, licenses, and agreements; note their deadlines.
+3. **Preserve the portfolio permanently**: store representative work and the full archive permanently; get a permanent URL and checksum.
+4. **Licensing status sheet**: for each work, record who it is licensed to, the scope, and the expiration date.
+5. **Handover memo**: write an "after I'm gone" note — which accounts to terminate, which income to handle, who may keep using the work.
 6. **Paper plus digital**: print the memo and keep it with the will; store the digital copy in permanent storage or with a trusted person.
 
-An honest limit: a blockchain timestamp proves the state of the file at upload time, not legal authenticity; Long Drive does not verify ownership of content. The legal force of contracts and licenses still rests on legal documents; for major arrangements, consult a lawyer.
+An honest limit: a blockchain timestamp proves the state of the file at upload time, not legal authenticity, and Long Drive does not verify ownership of content. The legal force of contracts and licenses still rests on legal documents; for major arrangements, consult a lawyer.
 
-## Why permanent preservation matters
+## Why the portfolio needs permanent storage
 
-The portfolio is a creator's income base and source of reputation. It needs: pay once, preserve permanently; not dependent on a platform, a company that is still alive, or an account that can fail.
+The portfolio is a creator's means of production, income base, and source of reputation — it needs to be paid for once, kept permanently, and not depend on a platform, a company that is still alive, or an account that can fail.
 
-For a full-time creator, the portfolio is the means of production. When a client asks "what have you done?", you need to produce something complete, verifiable, and permanently online.
+When a client asks "what have you done?", you need something complete, verifiable, and permanently online. Long Drive stores the portfolio, contract scans, and handover documents on the Arweave distributed network as a read-only archive, so clients, collaborators, and family can find your work through a permanent link without your account.
 
-Long Drive stores the portfolio, contract scans, and handover documents on the Arweave distributed network as a read-only archive. Clients, collaborators, and family can find your work through a permanent link — without your account.
+## One operator's view on keeping originals alive
+
+The practical version of this looks boring: pay once, put the originals somewhere they stop moving, and check periodically that they are still intact. Long Drive is pay-once permanent storage on Arweave — a read-only archive that does not depend on a subscription, a single server, or a link that can rot. There is a free tier for small collections, and free tools including a storage cost calculator and a file integrity checker at longdrive.cc/tools. What you cannot buy is the original itself, so treat the first-hand files as the thing worth protecting.
 
 ## Questions worth asking
 
@@ -62,15 +68,11 @@ Long Drive stores the portfolio, contract scans, and handover documents on the A
 - Ten years from now, if someone wants to license your work, can they find you?
 - In your media library, which items have licensing status you cannot even explain yourself?
 
-## Closing
-
-Digital estate planning is not cold procedure — it is the most practical care for handing your work safely to the next hands. A creator's digital estate is not just "who gets the accounts," but "how do the income, the work, and the rights continue." Inventory, archive, preserve permanently, write the instructions — so your creative life outlives you.
-
-Start with a list of income sources and accounts, then spend half a day writing the licensing status sheet. That alone dissolves half of the anxiety. As long as the work and the income remain, your creation continues.
-
+Digital estate planning is not cold procedure — it is the most practical care for handing your work to the next hands. Start with a list of income sources and accounts, then spend half a day writing the licensing status sheet. Inventory, archive, preserve permanently, write the instructions: as long as the work and the income remain, your creation continues.
 ---
 
 *This article is for general information only and is not legal or technical advice. Nothing here is an endorsement of any specific product or service.*
+
 
 ---
 *Cross-posted from [Long Drive Blog](https://longdrive.cc/blog) — permanent storage on Arweave. 本文由超算国际（香港）自动发布。*

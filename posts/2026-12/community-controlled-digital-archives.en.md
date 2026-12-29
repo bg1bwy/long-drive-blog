@@ -1,78 +1,76 @@
 ---
-title: "Community-Controlled Digital Archives: Principles and Practice"
-excerpt: "Layered access protocols, informed consent, and community governance — what community-controlled archives like Mukurtu CMS look like in practice, and where permanent storage fits as an optional supplement."
+title: "How can a community keep control of its own digital archive?"
+excerpt: "A community-controlled archive is one where the community writes the access rules, names the people who enforce them, and can take everything with it. Tools like Mukurtu CMS support layered access, but they never decide the rules for you."
 lang: en
 date: 2026-12-28
 canonical_url: https://longdrive.cc/blog/community-controlled-digital-archives
 ---
 
-# Community-Controlled Digital Archives: Principles and Practice
+A community-controlled archive is one where the community writes the access rules, names the people who enforce them, and can walk away with everything it owns. Systems such as Mukurtu CMS make layered access technically possible, but they do not decide anything on the community's behalf. Technology follows the community; reverse that order and you have a temporary deposit, not an archive.
 
-Where cultural materials are kept has never been only a technical question. For many Indigenous and local communities, archives touch identity, rights and sacred knowledge: who may see what, who may listen, what can go public, and what belongs only to family and ceremony. When these materials sit on servers run by outsiders, control is not in the community's hands.
+## Who writes the rules, and who enforces them?
 
-Community-controlled digital archives address exactly this: the community governs, and the community writes the rules. Technology is the servant, not the master — that is the premise behind every principle below.
+The direction, priorities and trade-offs of an archive belong to community councils, elder committees or cultural departments — never to a platform's feature list. Everything else follows from that:
 
-## Core principles
+- **Governance first.** Community bodies decide what gets recorded, what gets digitised, and what stays untouched.
+- **Informed consent.** Before recording, say plainly who will hear it, where it will be used, and for how long. Consent can be withdrawn.
+- **Exit is real.** The community can take all materials with it at any time, originals and metadata together, never locked inside one system.
+- **Transparent rules.** Access rules must be readable and checkable by community members; rules buried in technical details are not community control.
 
-- **Community governance comes first** — the direction, priorities and trade-offs of an archive are decided by community councils, elder committees or cultural departments, not by a platform's feature list.
-- **Layered access protocols** — not a binary of "public" or "private," but multiple layers: public, family-only, restricted to initiated members of a ceremony, seasonal restrictions, gender-based restrictions, and so on.
-- **Informed consent** — before anything is recorded, say clearly: who will hear this recording, where it will be used, and for how long. Consent can be withdrawn.
-- **Exit is possible** — the community can take all materials with it at any time, including original files and metadata, never locked into a single system.
-- **Transparent rules** — the access rules themselves must be readable and checkable by community members; rules hidden in technical details are not community control.
+## Why is public-or-private the wrong switch?
 
-## Examples in practice
+Because cultural materials rarely fit a binary. Real protocols have layers: public, family-only, restricted to initiated members of a ceremony, seasonal restrictions, gender-based restrictions, and more.
 
-Mukurtu CMS is the most cited community-controlled archive system. It builds Traditional Knowledge Labels into the system so access rules can be designed by family, initiation level, gender and season — not just a public/private switch. Many community libraries, schools and cultural centers adopt a similar architecture.
+A single on/off switch forces difficult knowledge into the wrong category — either exposed or unreachable. Layered protocols let the community say "this belongs to this family, at this time, to these people." That precision is the point, and it is also why rules hidden in configuration files fail: members must be able to read them.
 
-What these systems share: the technology exists, but the rules are written first. Choosing a system is only the starting point; the real work is whether the community has clearly named people to maintain the rules, answer access requests, and handle withdrawals of consent.
+## Mukurtu CMS: rules built into the system
 
-Why stress all this? Because most digital projects die in their second year: the maintainer leaves, the budget disappears, and nobody remembers the rules. Community control means putting "people" before "systems" — an archive survives only if responsible humans are attached to it.
+Mukurtu CMS is the most cited community-controlled archive system, and it works by building Traditional Knowledge Labels into the system itself so access can be designed around family, initiation level, gender and season rather than a public/private toggle. Many community libraries, schools and cultural centres adopt a similar architecture.
 
-## What AI can help with
+What those systems share is a sequence: the rules are written first, and choosing a system is only the starting point. The real work is organisational — whether the community has clearly named people to maintain the rules, answer access requests, and handle withdrawals of consent.
 
-- Transcribing oral histories and old recordings so materials become searchable;
-- Restoring damaged photographs and video;
-- Building translations and indexes for multilingual communities;
-- Organizing scattered digital material into catalogs.
+## What can AI do for oral history — and what can't it do?
 
-But AI only makes copies and tools. The real questions are: where are these materials kept, who controls them, and who decides the rules.
+AI is genuinely useful on the edges of the archive: making scattered material usable, not replacing it.
 
-## Permanent storage: an optional supplement
+- Transcribing oral histories and old recordings so they become searchable.
+- Restoring damaged photographs and video.
+- Building translations and indexes for multilingual communities.
+- Organising scattered digital material into catalogs.
 
-If a community decides that some materials should become a public, read-only permanent archive — for example historical photographs released with consent, or language teaching materials — then a storage model that does not depend on a single server is worth considering.
+But AI only produces copies, indexes and tools. The originals and the first-hand records are the treasure — and where those originals are stored decides whether they disappear. That is a storage and governance question, not a model question.
 
-Long Drive's approach: pay once, and files are stored on the Arweave network as a permanently readable, read-only archive. No subscription, no dependence on one server, no link that rots. It fits materials that are "already decided to be public, and we only want them not to disappear."
+## When does permanent, read-only storage fit?
 
-To be clear: this is a supplement, not a replacement. Community-controlled materials should stay in systems the community itself governs. Long Drive does not verify content authenticity or ownership, and a blockchain timestamp only proves the state at upload time. Sensitive materials do not belong in any public archive.
+When a community has already decided that some materials are public — historical photographs released with consent, language teaching materials — and the only remaining goal is that they not vanish. Then a storage model that does not depend on a single server is worth considering.
 
-## A practical workflow
+Long Drive's approach is pay once, with files stored on the Arweave network as a permanently readable, read-only archive: no subscription, no dependence on one server, no link that rots. It fits exactly one thing — "this is already decided to be public, and we only want it not to disappear."
 
-1. **Write the rules first, then digitize** — the community decides access protocols before any scanning or uploading.
-2. **Layered storage** — sensitive materials stay in community systems; only consented public materials go to a permanent archive.
-3. **Transcribe and restore** — use AI, but community members verify the content.
-4. **Get permanent links and checksums** — for public materials, obtain verifiable permanent URLs and integrity checksums.
-5. **Review regularly** — rules and consent change over time; check access settings once a year.
-6. **Rehearse the exit** — every few years, run a "take everything with us" drill to confirm materials and metadata can really leave.
+The limits matter as much as the fit. This is a supplement, not a replacement: community-controlled materials should stay in systems the community itself governs. Long Drive does not verify content authenticity or ownership, and a blockchain timestamp only proves the state at upload time. Sensitive materials do not belong in any public archive.
 
-## Questions worth asking
+From the operator's side, the practical shape is simple: storage is paid once rather than rented by the month, and the Arweave archive is read-only, so it does not depend on a subscription, a single server, or a link that can rot. Small collections can start on a free tier. Free tools — a storage cost calculator and a file integrity checker — are available at longdrive.cc/tools.
 
-- Whose server holds these materials today? What happens if that company closes?
-- Are the access rules written down, or only in someone's head?
-- If the community wants to take everything with it, can it?
-- Is there someone to answer requests like "I would like to hear that recording"?
-- Will anyone still be maintaining the system in five years?
+## A workflow that assumes the maintainer will leave
 
-## Closing
+Most digital projects die in their second year: the maintainer leaves, the budget disappears, and nobody remembers the rules. Design for that day.
 
-Community-controlled archives do not reject technology — they make technology follow the community. Rules first, tools second: that is how culture is preserved in the digital age.
+1. **Write the rules first, then digitise.** Access protocols are settled before any scanning or uploading begins.
+2. **Store in layers.** Sensitive materials stay in community systems; only consented public materials go to a permanent archive.
+3. **Transcribe and restore with AI, but have community members verify the content.**
+4. **Get permanent links and checksums** for public materials — verifiable URLs and integrity checksums.
+5. **Review annually.** Rules and consent change over time, so access settings need a yearly check.
+6. **Rehearse the exit.** Every few years, run a "take everything with us" drill to confirm materials and metadata can genuinely leave.
 
-Where files live matters, but matters less than this: who writes the rules, who enforces them, and who interprets them. Only when all three sit in the community's hands does the archive truly belong to the community.
+Alongside the workflow, five questions expose the weak points fast: whose server holds these materials today, and what happens if that company closes; are the access rules written down or only in someone's head; if the community wants everything, can it take it; is there someone to answer "I would like to hear that recording"; and will anyone still be maintaining the system in five years. Community control means putting people before systems — an archive survives only if responsible humans are attached to it.
 
-Reverse that order, and an archive is just a temporary deposit.
+Community-controlled archives do not reject technology; they make technology follow the community. Rules first, tools second: that is how culture is preserved in the digital age.
+
+Where files live matters, but less than this: who writes the rules, who enforces them, and who interprets them. Only when all three sit in the community's hands does the archive truly belong to the community.
 
 ---
 
 *This article is for general information only and is not legal or technical advice. Nothing here is an endorsement of any specific product or service.*
+
 
 ---
 *Cross-posted from [Long Drive Blog](https://longdrive.cc/blog) — permanent storage on Arweave. 本文由超算国际（香港）自动发布。*
