@@ -2,7 +2,7 @@
 title: "How do I choose permanent storage? Google Drive, iCloud, and Arweave compared (2026)"
 excerpt: "Subscription clouds are built for daily use, not heirlooms. True permanent storage means read-only files, no dependence on a single company, and one upfront payment — here is how the options actually compare."
 lang: en
-date: 2026-12-29
+date: 2026-12-30
 canonical_url: https://longdrive.cc/blog/permanent-storage-comparison-2026
 ---
 
@@ -22,7 +22,7 @@ To judge whether a service is genuinely permanent, three tests are enough:
 - **No dependence on a single company**: data is distributed and continuously verified across a network. If the front-end website shuts down, the data itself was never on that server;
 - **Paid once**: one payment, and no renewal question exists no matter how long the service operates.
 
-Arweave is the most mature layer for this model today; Long Drive builds a consumer-facing interface on top of it. One honest caveat: Arweave storage costs more than a subscription, because you are paying for "forever." What you get in return is total freedom from service shutdowns, price hikes, and account bans.
+Arweave is the most mature layer for this model today; Long Drive builds a consumer-facing interface on top of it (for a deeper comparison of Arweave, IPFS, and Filecoin, see [this article](/en/blog/arweave-vs-ipfs-vs-filecoin)). One honest caveat: Arweave storage costs more than a subscription, because you are paying for "forever." What you get in return is total freedom from service shutdowns, price hikes, and account bans.
 
 ## The four options side by side
 
@@ -35,10 +35,9 @@ Arweave is the most mature layer for this model today; Long Drive builds a consu
 
 One practical test: **if this file vanished from every cloud tomorrow, could you buy it back at any price?**
 
-- If it can be re-downloaded, re-shot, or re-found in a community — it is not heirloom-grade;
-- If it happened once and can never happen again, exists on only one device, or the people in it are gone — heirloom-grade.
+If it can be re-downloaded, re-shot, or re-found in a community, it is not heirloom-grade; if it happened once and can never happen again, exists on only one device, or the people in it are gone, it is. For a fuller framework on which files are worth archiving permanently, see [this article](/en/blog/which-files-worth-permanent-archive).
 
-The right handling for heirloom-grade files: keep one copy in permanent storage (the unalterable copy is the proof of the original), keep a working copy on a subscription cloud, and keep both.
+The right handling for heirloom-grade files: keep one copy in permanent storage, keep a working copy on a subscription cloud, and keep both.
 
 ## When permanent storage is the wrong tool
 
@@ -67,6 +66,7 @@ A: It depends on volume. The Arweave model is a one-time buyout — use the stor
 ---
 
 *This article is for general information only and is not legal or technical advice. Nothing here is an endorsement of any specific product or service.*
+
 
 ---
 *Cross-posted from [Long Drive Blog](https://longdrive.cc/blog) — permanent storage on Arweave. 本文由超算国际（香港）自动发布。*
